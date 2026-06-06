@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "id": "1",
+      "score": 0.0,
+      "reason": "partial token overlap"
+    },
+    {
+      "id": "2",
+      "score": 0.0,
+      "reason": "partial token overlap"
+    },
+    {
+      "id": "3",
+      "score": 0.0,
+      "reason": "partial token overlap"
+    },
+    {
+      "id": "4",
+      "score": 1.0,
+      "reason": "exact match"
+    }
+  ],
+  "summary": {
+    "average_score": 0.25,
+    "number_of_items": 4,
+    "number_of_exact_matches": 1,
+    "number_of_failed_items": 3
+  }
+}
